@@ -1,4 +1,5 @@
 # TenshiBot Commands
+*some commands broke during the v2 update, they will get fixed at some point
 
 ## General commands 
 
@@ -49,5 +50,13 @@ Commands in this section are/were used for testing things and may get removed/br
 | Command          | Description                                                  |
 |------------------|--------------------------------------------------------------|
 | nsfwtest         | checks to see if a channel is set as nsfw or not             |
+
+## broken commands
+Commands in this section broke during the v2 update and will get fixed at some point
+
+| Command          | Description                                                  |
+|------------------|--------------------------------------------------------------|
+|  say             | disabled, Having @tenshiBot and = as a prefix broke this     |
+|  dsay            | disabled, Having @tenshiBot and = as a prefix broke this     |
 
 
