@@ -1,0 +1,51 @@
+# TenshiBot Commands
+
+## General commands 
+
+| Command         | Description                                                |
+|-----------------|------------------------------------------------------------|
+| about           | view bot version, server count and uptime                  |
+| invite          | get an invite link to add the bot to your server           |
+| support         | Join TenshiBot's server                                    |
+| help            | View the help message                                      |
+| patreon         | Patreon link                                               |
+
+
+## Fun commands
+
+| Command          | Description                                                  |
+|------------------|--------------------------------------------------------------|
+| safebooru`<tag>` | Search safebooru                                             |
+| gelbooru`<tag>`  | Search gelbooru, can only be used in nsfw channels           |
+| rate`<item>`     | Rate something                                               |
+
+
+## Touhou images
+Get a random Touhou image from safebooru without having to type the full character tag
+
+| Command          | Description                                                  |
+|------------------|--------------------------------------------------------------|
+| Reimu            | Shrine maiden of paradise                                    |
+| Marisa           | Ordinary Witch                                               |
+| Tenshi           | Celestial                                                    |
+| Cirno            | ⑨                                                            |
+| Meiling          |                                                              |
+| Sakuya           |                                                              |
+| Flandre          | Kyuu~                                                        |
+| Rumia            | Is that so?                                                  |
+
+## Other images
+
+| Command          | Description                                                  |
+|------------------|--------------------------------------------------------------|
+| Suguri           | Suguri from S/AOS/OJ                                         |
+
+
+## debugging commands
+Commands in this section are/were used for testing things and may get removed/break at any time
+
+| Command          | Description                                                  |
+|------------------|--------------------------------------------------------------|
+| nsfwtest         | checks to see if a channel is set as nsfw or not             |
+
+
