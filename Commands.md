@@ -22,6 +22,7 @@
 
 ## Touhou images
 Get a random Touhou image from safebooru without having to type the full character tag
+*More characters are supported than whats listed here
 
 | Command          | Description                                                  |
 |------------------|--------------------------------------------------------------|
