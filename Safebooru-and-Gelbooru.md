@@ -1,0 +1,19 @@
+# What is Safebooru
+Safebooru is a tag based image search website, read more about booru sites [here](https://tvtropes.org/pmwiki/pmwiki.php/Main/ImageBooru)
+
+# What is Gelbooru
+Similar thing to Safebooru but also let's you search for NSFW images by default
+
+# Searching Safebooru/Gelbooru
+* When searching for a character you'll need to know their tag eg. `hinanawi_tenshi`
+* if you want to search for multiple characters then put a + inbetween the character tags eg `hinanawi_tenshi+nagae_iku`
+* Read this for more information about searching https://safebooru.org/index.php?page=help&topic=cheatsheet
+
+# I keep getting "no posts found" error
+
+* Are you searching for the right tag? Tenshi's name is Tenshi Hinanawi however her booru tag is reversed (hinanawi_tenshi)
+* Some characters may have extra text at the end of their tag to indicate what series they are from, For example Junko's tag is written as `junko_(touhou)`
+* Check the tag actually exists by typing it into the search bar on https://safebooru.donmai.us/
+
+# Limitations 
+*Loli and Shota tags cannot be searched for with the Gelbooru command, attempting to search for them will cause Tenshi to return no posts. This is intentional as the Discord TOS doesn't allow these types of images
