@@ -1,5 +1,4 @@
 # TenshiBot Commands
-*some commands broke during the v2 update, they will get fixed at some point
 
 ## General commands 
 
@@ -19,12 +18,16 @@
 | safebooru`<tag>` | Search safebooru                                             |
 | gelbooru`<tag>`  | Search gelbooru, can only be used in nsfw channels           |
 | rate`<item>`     | Rate something                                               |
+| say`<something>` | Make Tenshi say stuff                                        |
+| dsay`<something>`| same as say but deletes the invoking command                 |
+| md`<emote>`      | Get the ID of a custom emoji                                 |
+| emote`<id>`      | Make Tenshi send an emoji from another server                |
 
 
 ## Touhou images
 Get a random Touhou image from safebooru without having to type the full character tag
 
-*More characters are supported than whats listed here
+*More characters are supported than what is listed here
 
 | Command          | Description                                                  |
 |------------------|--------------------------------------------------------------|
@@ -51,12 +54,6 @@ Commands in this section are/were used for testing things and may get removed/br
 |------------------|--------------------------------------------------------------|
 | nsfwtest         | checks to see if a channel is set as nsfw or not             |
 
-## broken commands
-Commands in this section broke during the v2 update and will get fixed at some point
 
-| Command          | Description                                                  |
-|------------------|--------------------------------------------------------------|
-|  say             | disabled, Having @tenshiBot and = as a prefix broke this     |
-|  dsay            | disabled, Having @tenshiBot and = as a prefix broke this     |
 
 
