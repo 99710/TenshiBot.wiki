@@ -1,0 +1,13 @@
+![tb_permission](https://media.discordapp.net/attachments/313659023767502848/314325655686742017/permissions.PNG?width=333&height=435)
+
+Change Nickname - Allows the bot to change it's nickname, note that the change nickname command can only be used by me so if i'm not on your server then you don't have to worry about that one. if you want to change Tenshi's nickname on your server right click on her and select change nickname, note that you will need the manage nicknames permission on your server to do this
+
+Read Messages - Needed for tenshi to read messages
+
+Send Messages - Self explanatory, Allows Tenshi to send messages to your server. Without it, Tenshi won't be able to respond to any commands
+
+Embed Links - Needed for Booru based commands to work
+
+Attach Files - This is needed for commands such as jojo
+
+Add Reactions - Needed for Tenshi to add reactions to messages. Currently unimplemented although may be at some point
