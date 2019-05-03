@@ -2,7 +2,7 @@
 Safebooru is a tag based image search website, read more about booru sites [here](https://tvtropes.org/pmwiki/pmwiki.php/Main/ImageBooru)
 
 ## What is Gelbooru
-Similar thing to Safebooru but also let's you search for NSFW images by default
+Similar thing to Safebooru but also lets you search for NSFW images by default
 
 ## Searching Safebooru/Gelbooru
 * When searching for a character you'll need to know their tag eg. `hinanawi_tenshi`
