@@ -21,6 +21,7 @@
 | say`<something>` | Make Tenshi say stuff                                        |
 | dsay`<something>`| same as say but deletes the invoking command                 |
 | md`<emote>`      | Get the ID of a custom emoji                                 |
+| emote`<emote>`   | Send an emoji from another server, leave out the <>          |
 | jojo`<someone>`  | Stop someone, JoJo style                                     |
 | banana`<someone>`| Banana someone                                               |
 | oil`<someone>`   | Oil someone                                                  |
