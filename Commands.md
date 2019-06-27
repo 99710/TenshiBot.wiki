@@ -25,6 +25,7 @@
 | jojo`<someone>`  | Stop someone, JoJo style                                     |
 | banana`<someone>`| Banana someone                                               |
 | oil`<someone>`   | Oil someone                                                  |
+| gif              | Random Touhou GIF                                            |
 
 
 ## Touhou images
