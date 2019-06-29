@@ -44,6 +44,20 @@ Get a random Touhou image from safebooru without having to type the full charact
 | Flandre          | Kyuu~                                                        |
 | Rumia            | Is that so?                                                  |
 
+
+## Touhou images (fan characters)
+Get a random Touhou image from safebooru without having to type the full character tag
+
+
+| Command          | Description                                                  |
+|------------------|--------------------------------------------------------------|
+| Youka            | Youka Kazami (Daughter of Yuuka)                             |
+| Kokuu            | Kokuu Haruto (Daughter of Okuu)                              |
+| ex_rumia         | Rumia in 'EX' form                                           |
+| Hei              | Hei Meiling/Lie Meiling                                      |
+| flan-maman       | Older Flandre                                                |
+
+
 ## Other images
 
 | Command          | Description                                                  |
