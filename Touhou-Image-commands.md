@@ -85,5 +85,11 @@
 * Joon
 * Murasa
 * Mamizou
-* Rinnosuke
+* Saki
+* Mayumi
+* Yachie
+* Keiki
+* Urumi
+* Kutaka
+* Eika
 
