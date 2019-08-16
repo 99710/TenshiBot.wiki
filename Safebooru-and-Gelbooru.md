@@ -1,6 +1,9 @@
 ## What is Safebooru
 Safebooru is a tag based image search website, read more about booru sites [here](https://tvtropes.org/pmwiki/pmwiki.php/Main/ImageBooru)
 
+## Why Safebooru instead of Danbooru?
+Danbooru has a 2 tag search limitation (for free users). Safebooru doesn't have this
+
 ## What is Gelbooru
 Similar thing to Safebooru but also lets you search for NSFW images by default
 
@@ -17,7 +20,7 @@ Similar thing to Safebooru but also lets you search for NSFW images by default
 * Check the tag actually exists by typing it into the search bar on https://safebooru.donmai.us/
 
 ## I'm trying to use the gelbooru in a nsfw channel but Tenshi keeps saying the channel isn't NSFW
-* The channel isn't marked as an NSFW channel in the channel settings
+* [The channel isn't marked as an NSFW channel in the channel settings](https://support.discordapp.com/hc/en-us/articles/115000084051-NSFW-channels-and-content)
 
 ## Gelbooru isn't giving me any NSFW images
 * Add rating:explicit as a search tag
