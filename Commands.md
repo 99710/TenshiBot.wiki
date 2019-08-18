@@ -26,6 +26,9 @@
 | banana`<someone>`| Banana someone                                               |
 | oil`<someone>`   | Oil someone                                                  |
 | gif              | Random Touhou GIF                                            |
+| f                | Pay respects                                                 |
+
+*f command only works by mention to avoid clashes with other bots
 
 
 ## Touhou images
