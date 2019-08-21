@@ -9,6 +9,9 @@ Twitter functionality allows users to send phrases and other things
 
 What you tweet is up to you but please be mindful of Twitter's rules https://help.twitter.com/en/rules-and-policies/twitter-rules
 
+## Links in tweets
+At this time only YouTube links are supported
+
 ## Profanity
 Profane words will be replaced with **** to comply with Twitter's policies 
 
