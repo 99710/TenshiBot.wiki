@@ -9,27 +9,33 @@
 | support            | Join TenshiBot's server                                    |
 | help               | View the help message                                      |
 | patreon            | Patreon link                                               |
-| sendtweet `<tweet>`| Send a tweet                                               |
+| kofi               | Ko-fi link                                                 |
+
 
 
 ## Fun commands
 
-| Command          | Description                                                  |
-|------------------|--------------------------------------------------------------|
-| safebooru`<tag>` | Search safebooru                                             |
-| gelbooru`<tag>`  | Search gelbooru, can only be used in nsfw channels           |
-| rate`<item>`     | Rate something                                               |
-| say`<something>` | Make Tenshi say stuff                                        |
-| dsay`<something>`| same as say but deletes the invoking command                 |
-| md`<emote>`      | Get the ID of a custom emoji                                 |
-| emote`<emote>`   | Send an emoji from another server, leave out the <>          |
-| jojo`<someone>`  | Stop someone, JoJo style                                     |
-| banana`<someone>`| Banana someone                                               |
-| oil`<someone>`   | Oil someone                                                  |
-| gif              | Random Touhou GIF                                            |
-| f                | Pay respects                                                 |
+| Command             | Description                                                  |
+|---------------------|--------------------------------------------------------------|
+| safebooru`<tag>`    | Search safebooru                                             |
+| gelbooru`<tag>`     | Search gelbooru, can only be used in nsfw channels           |
+| rate`<item>`        | Rate something                                               |
+| say`<something>`    | Make Tenshi say stuff                                        |
+| dsay`<something>`   | same as say but deletes the invoking command                 |
+| md`<emote>`         | Get the ID of a custom emoji                                 |
+| emote`<emote>`      | Send an emoji from another server, leave out the <>          |
+| jojo`<someone>`     | Stop someone, JoJo style                                     |
+| banana`<someone>`   | Banana someone                                               |
+| oil`<someone>`      | Oil someone                                                  |
+| gif                 | Random Touhou GIF                                            |
+| f                   | Pay respects                                                 |
+| sendtweet `<tweet>` | Send a tweet                                                 |
 
 *f command only works by mention to avoid clashes with other bots
+
+*It's recomended to read the Twitter wiki page when using the sendtweet feature for the first time
+
+*Twitter features are expermential and may be disabled at any time
 
 
 ## Touhou images
