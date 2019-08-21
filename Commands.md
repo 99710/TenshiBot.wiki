@@ -2,13 +2,14 @@
 
 ## General commands 
 
-| Command         | Description                                                |
-|-----------------|------------------------------------------------------------|
-| about           | view bot version, server count and uptime                  |
-| invite          | get an invite link to add the bot to your server           |
-| support         | Join TenshiBot's server                                    |
-| help            | View the help message                                      |
-| patreon         | Patreon link                                               |
+| Command            | Description                                                |
+|--------------------|------------------------------------------------------------|
+| about              | view bot version, server count and uptime                  |
+| invite             | get an invite link to add the bot to your server           |
+| support            | Join TenshiBot's server                                    |
+| help               | View the help message                                      |
+| patreon            | Patreon link                                               |
+| sendtweet `<tweet>`| Send a tweet                                               |
 
 
 ## Fun commands
