@@ -28,6 +28,7 @@
 | banana`<someone>`   | Banana someone                                               |
 | oil`<someone>`      | Oil someone                                                  |
 | gif                 | Random Touhou GIF                                            |
+| hooray              | Walfas Cirno hooray                                          |
 | f                   | Pay respects                                                 |
 | sendtweet `<tweet>` | Send a tweet                                                 |
 
