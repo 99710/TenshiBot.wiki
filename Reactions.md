@@ -8,7 +8,6 @@ Certian messages can be reacted to for more information or to do various things
 |--------------------|------------------------------------------------------------|
 | :label:            | View image tags                                            |
 | :x:                | Delete the image                                           |
-| :pushpin:          | Pin the image to the channel                               |
 | :bird:             | Tweet the image from Tenshi's twitter                      |
 
 ### Error messages
