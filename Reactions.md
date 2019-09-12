@@ -2,11 +2,12 @@
 Certian messages can be reacted to for more information or to do various things
 ![Reactions](https://github.com/99710/TenshiBot/blob/master/pics/react_2.PNG)
 
-### Character images
+### On any character image or Gif image
+(also applies to moko command)
 
 | Emoji              | Description                                                |
 |--------------------|------------------------------------------------------------|
-| :label:            | View image tags                                            |
+| :label:            | Show the image tags                                        |
 | :x:                | Delete the image                                           |
 | :bird:             | Tweet the image from Tenshi's twitter                      |
 
