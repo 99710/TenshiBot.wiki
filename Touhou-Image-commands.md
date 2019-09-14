@@ -92,4 +92,7 @@
 * Urumi
 * Kutaka
 * Eika
+* Shinki
+* Yumemi
+* Sariel
 
