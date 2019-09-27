@@ -10,13 +10,12 @@ Twitter functionality allows users to send phrases and other things
 What you tweet is up to you but please be mindful of Twitter's rules https://help.twitter.com/en/rules-and-policies/twitter-rules
 
 ## Links in tweets
-At this time only YouTube links are supported
+At this time no links are supported 
 
 ## Profanity
 Profane words will be replaced with **** to comply with Twitter's policies 
 
 https://help.twitter.com/en/rules-and-policies/abusive-behavior
-
 
 **Intentionally trying to bypass the profanity filter may result in your Discord user ID being globally blacklisted from the bot**
 
@@ -37,7 +36,12 @@ You are trying to tweet using non ASCII characters which aren't supported at thi
 ### Username error
 ![Error 2](https://github.com/99710/TenshiBot/blob/master/pics/tweet_error_2.PNG)
 
-Discord username contains profanity 
+Discord username contains profanity
+
+### URL error
+![Error 6](https://github.com/99710/TenshiBot/blob/master/pics/tweet_error_6.PNG)
+
+Tweet to be sent contains a URL or text that was detected as a URL 
 
 ### Timeout error
 ![Error 3](https://github.com/99710/TenshiBot/blob/master/pics/tweet_error_3.PNG)
