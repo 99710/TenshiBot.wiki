@@ -1,4 +1,5 @@
 # TenshiBot Commands
+Commands can be ran by mentioning tenshi (@tenshibot) or with =
 
 ## General commands 
 
@@ -27,10 +28,12 @@
 | jojo`<someone>`     | Stop someone, JoJo style                                     |
 | banana`<someone>`   | Banana someone                                               |
 | oil`<someone>`      | Oil someone                                                  |
+| honk                | Chen honk                                                    |
 | gif                 | Random Touhou GIF                                            |
 | hooray              | Walfas Cirno hooray                                          |
 | f                   | Pay respects                                                 |
 | sendtweet `<tweet>` | Send a tweet                                                 |
+
 
 *f command only works by mention to avoid clashes with other bots
 
@@ -50,8 +53,8 @@ Get a random Touhou image from safebooru without having to type the full charact
 | Marisa           | Ordinary Witch                                               |
 | Tenshi           | Celestial                                                    |
 | Cirno            | ⑨                                                            |
-| Meiling          |                                                              |
-| Sakuya           |                                                              |
+| Meiling          | Jaooo!                                                       |
+| Sakuya           | Scarlet devil mansion maid                                   |
 | Flandre          | Kyuu~                                                        |
 | Rumia            | Is that so?                                                  |
 
