@@ -1,4 +1,4 @@
-Note: This feature is expermential and may be disabled at any time
+Note: This feature is experimental and may be disabled at any time
 
 ## Using Twitter functionality
 ![twitter](https://github.com/99710/TenshiBot/blob/master/pics/twitter.PNG)
@@ -12,12 +12,15 @@ What you tweet is up to you but please be mindful of Twitter's rules https://hel
 ## Links in tweets
 At this time no links are supported 
 
+## Mentioning (@)
+Mentioning accounts is unsupported to prevent abuse 
+
 ## Profanity
 Profane words will be replaced with **** to comply with Twitter's policies 
 
 https://help.twitter.com/en/rules-and-policies/abusive-behavior
 
-**Intentionally trying to bypass the profanity filter may result in your Discord user ID being globally blacklisted from the bot**
+**Intentionally trying to bypass the profanity/link filter may result in your Discord user ID being globally blacklisted from the bot**
 
 
 
