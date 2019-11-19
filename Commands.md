@@ -1,5 +1,5 @@
 # TenshiBot Commands
-Commands can be ran by mentioning tenshi (@tenshibot) or with =
+Commands can be ran by mentioning tenshi (@tenshibot)
 
 ## General commands 
 
