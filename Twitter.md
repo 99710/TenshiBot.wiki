@@ -9,6 +9,9 @@ Twitter functionality allows users to send phrases and other things
 
 What you tweet is up to you but please be mindful of Twitter's rules https://help.twitter.com/en/rules-and-policies/twitter-rules
 
+## Account requirements
+Your Discord account needs to be at least a month old in order to use the Twitter feature
+
 ## Links in tweets
 At this time no links are supported 
 
