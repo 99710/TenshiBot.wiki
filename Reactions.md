@@ -12,7 +12,6 @@ Certian messages can be reacted to for more information or to do various things
 |--------------------|------------------------------------------------------------|
 | :label:            | Show the image tags                                        |
 | :x:                | Delete the image                                           |
-| :bird:             | Tweet the image from Tenshi's twitter                      |
 
 ### Error messages
 
