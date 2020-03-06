@@ -5,7 +5,7 @@ Commands can be ran by mentioning tenshi (@tenshibot)
 
 | Command            | Description                                                |
 |--------------------|------------------------------------------------------------|
-| about              | view bot version, server count and uptime                  |
+| about              | view bot version, server count, uptime and build info      |
 | invite             | get an invite link to add the bot to your server           |
 | support            | Join TenshiBot's server                                    |
 | help               | View the help message                                      |
@@ -86,7 +86,7 @@ Commands in this section are/were used for testing things and may get removed/br
 
 | Command          | Description                                                  |
 |------------------|--------------------------------------------------------------|
-| nsfwtest         | checks to see if a channel is set as nsfw or not             |
+| nsfwtest         | checks to see if a channel is set as nsfw , won't work in DMs|
 
 
 
