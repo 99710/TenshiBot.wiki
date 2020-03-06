@@ -33,6 +33,7 @@ Commands can be ran by mentioning tenshi (@tenshibot)
 | hooray              | Walfas Cirno hooray                                          |
 | f                   | Pay respects                                                 |
 | sendtweet `<tweet>` | Send a tweet                                                 |
+| confused            | ¯\_(ツ)_/¯                                                   |
 
 
 *f command only works by mention to avoid clashes with other bots
