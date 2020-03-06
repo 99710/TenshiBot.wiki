@@ -57,7 +57,7 @@ Get a random Touhou image from safebooru without having to type the full charact
 | Tenshi           | Celestial                                                    |
 | Cirno            | ⑨                                                            |
 | Meiling          | Jaooo!                                                       |
-| Sakuya           | Scarlet devil mansion maid                                   |
+| Sakuya           | Maid that wears pa- *knifed*                                |
 | Flandre          | Kyuu~                                                        |
 | Rumia            | Is that so?                                                  |
 
