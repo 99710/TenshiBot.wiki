@@ -3,15 +3,15 @@ Commands can be ran by mentioning tenshi (@tenshibot)
 
 ## General commands 
 
-| Command              | Description                                                |
-|----------------------|------------------------------------------------------------|
-| about                | view bot version, server count, uptime and build info      |
-| invite               | get an invite link to add the bot to your server           |
-| support              | Join TenshiBot's server                                    |
-| help                 | View the help message                                      |
-| patreon              | Patreon link                                               |
-| kofi                 | Ko-fi link                                                 |
-| messagedev <message> | Send a message to the bot dev                              |
+| Command                | Description                                                |
+|------------------------|------------------------------------------------------------|
+| about                  | view bot version, server count, uptime and build info      |
+| invite                 | get an invite link to add the bot to your server           |
+| support                | Join TenshiBot's server                                    |
+| help                   | View the help message                                      |
+| patreon                | Patreon link                                               |
+| kofi                   | Ko-fi link                                                 |
+| messagedev `<message>` | Send a message to the bot dev                              |
 
 
 
