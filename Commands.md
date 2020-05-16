@@ -35,6 +35,7 @@ Commands can be ran by mentioning tenshi (@tenshibot)
 | f                   | Pay respects                                                 |
 | sendtweet `<tweet>` | Send a tweet                                                 |
 | confused            | `¯\_(ツ)_/¯`                                                 |
+| ai `<query>         | Ask Cleverbot something                                      |
 
 
 *f command only works by mention to avoid clashes with other bots
@@ -58,7 +59,7 @@ Get a random Touhou image from safebooru without having to type the full charact
 | Tenshi           | Celestial                                                    |
 | Cirno            | ⑨                                                            |
 | Meiling          | Jaooo!                                                       |
-| Sakuya           | Maid that wears pa- *knifed*                                |
+| Sakuya           | Maid that wears pa- *knifed*                                 |
 | Flandre          | Kyuu~                                                        |
 | Rumia            | Is that so?                                                  |
 
