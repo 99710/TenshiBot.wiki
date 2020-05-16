@@ -1,5 +1,5 @@
 ### `dsay` doesn't delete the invoking message
-Give Tenshi a role that has the manage messages permission. By default this permission isn't asked for when you first add her to your server since no other commands make use of it
+Give Tenshi a role that has the manage messages permission. By default this permission isn't asked for when you first add her to your server since no other commands make use of it. Tenshi will inform you if you use this command without manage messages permission
 
 ### Tenshi isn't responding to any commands
 Check that Tenshi has permission to send messages to the channel,Servers that use permissions extensively may need to configure Tenshi's role so she is able to respond to messages.
