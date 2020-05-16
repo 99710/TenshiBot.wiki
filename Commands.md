@@ -35,7 +35,7 @@ Commands can be ran by mentioning tenshi (@tenshibot)
 | f                   | Pay respects                                                 |
 | sendtweet `<tweet>` | Send a tweet                                                 |
 | confused            | `¯\_(ツ)_/¯`                                                 |
-| ai `<query>         | Ask Cleverbot something                                      |
+| ai `<query>`        | Ask Cleverbot something                                      |
 
 
 *f command only works by mention to avoid clashes with other bots
