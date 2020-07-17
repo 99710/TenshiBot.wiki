@@ -1,11 +1,8 @@
-## What is Safebooru
-Safebooru is a tag based image search website, read more about booru sites [here](https://tvtropes.org/pmwiki/pmwiki.php/Main/ImageBooru)
+## What is Safebooru/Gelbooru
+Safebooru and Gelbooru are tag based image search website, read more about booru sites [here](https://tvtropes.org/pmwiki/pmwiki.php/Main/ImageBooru)
 
-## Why Safebooru instead of Danbooru?
-Danbooru has a 2 tag search limitation (for free users). Safebooru doesn't have this
-
-## What is Gelbooru
-Similar thing to Safebooru but also lets you search for NSFW images by default
+## Why Safebooru/Gelbooru instead of Danbooru?
+Danbooru has a 2 tag search limitation (for free users). Safebooru/Gelbooru doesn't have this
 
 ## Searching Safebooru/Gelbooru
 * When searching for a character you'll need to know their tag eg. `hinanawi_tenshi`
