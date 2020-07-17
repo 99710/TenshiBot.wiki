@@ -6,7 +6,7 @@ Tenshi will inform you if you use this command without manage messages permissio
 ### Tenshi isn't responding to any commands
 Check that Tenshi has permission to send messages to the channel,Servers that use permissions extensively may need to configure Tenshi's role so she is able to respond to messages. You should get a DM from Tenshi if she can't send messages in a channel
 
-Verify she is working by using a command in a DM. If her playing status says rebooting then wait a ~2min for the server to reboot
+Verify she is working by using a command in a DM. If her playing status says rebooting then wait ~2min for the server to reboot
 
 ### What do i get if i donate to the Patreon?
 You get a donator role here and you can also choose a custom role colour as well as your username being listed in the bot's help command
