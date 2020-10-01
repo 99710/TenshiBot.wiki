@@ -3,5 +3,5 @@
 
 <p>Note: "Discord Bots" and "Discord Bot List" have the = prefix disabled regardless of roles, if you wish to use Tenshi there then use @TenshiBot<p>
 
-![Role](https://github.com/99710/TenshiBot/blob/master/pics/disable_1.png)
-![Role](https://github.com/99710/TenshiBot/blob/master/pics/disable_2.png)
+![Role](https://github.com/99710/TenshiBot/blob/master/pics/wiki/disable_1.png)
+![Role](https://github.com/99710/TenshiBot/blob/master/pics/wiki/disable_2.png)
