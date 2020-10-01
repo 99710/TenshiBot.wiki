@@ -1,7 +1,7 @@
 Note: This feature is experimental and may be disabled at any time
 
 ## Using Twitter functionality
-![twitter](https://github.com/99710/TenshiBot/blob/master/pics/twitter.PNG)
+![twitter](https://github.com/99710/TenshiBot/blob/master/pics/wiki/twitter.PNG)
 
 Twitter functionality allows users to send phrases and other things
 
@@ -32,7 +32,7 @@ https://help.twitter.com/en/rules-and-policies/abusive-behavior
 
 ## Troubleshooting/Errors
 ### Non ASCII error
-![Error 1](https://github.com/99710/TenshiBot/blob/master/pics/tweet_error_1.PNG)
+![Error 1](https://github.com/99710/TenshiBot/blob/master/pics/wiki/tweet_error_1.PNG)
 
 You are trying to tweet using non ASCII characters which aren't supported at this time
 
@@ -40,17 +40,17 @@ You are trying to tweet using non ASCII characters which aren't supported at thi
 
 
 ### Username error
-![Error 2](https://github.com/99710/TenshiBot/blob/master/pics/tweet_error_2.PNG)
+![Error 2](https://github.com/99710/TenshiBot/blob/master/pics/wiki/tweet_error_2.PNG)
 
 Discord username contains profanity
 
 ### URL error
-![Error 6](https://github.com/99710/TenshiBot/blob/master/pics/tweet_error_6.PNG)
+![Error 6](https://github.com/99710/TenshiBot/blob/master/pics/wiki/tweet_error_6.PNG)
 
 Tweet to be sent contains a URL or text that was detected as a URL 
 
 ### Timeout error
-![Error 3](https://github.com/99710/TenshiBot/blob/master/pics/tweet_error_3.PNG)
+![Error 3](https://github.com/99710/TenshiBot/blob/master/pics/wiki/tweet_error_3.PNG)
 
 You didn't react to the confirmation prompt
 
