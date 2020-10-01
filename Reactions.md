@@ -1,7 +1,7 @@
 
 
 Certian messages can be reacted to for more information or to do various things
-![Reactions](https://github.com/99710/TenshiBot/blob/master/pics/react_2.PNG)
+![Reactions](https://github.com/99710/TenshiBot/blob/master/pics/wiki/react_2.PNG)
 
 **Note: These may be removed in the future as the function used is deprecated in Python 3.8**
 
