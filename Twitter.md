@@ -25,8 +25,16 @@ https://help.twitter.com/en/rules-and-policies/abusive-behavior
 
 **Intentionally trying to bypass the profanity/link filter may result in your Discord user ID being globally blacklisted from the bot**
 
+## Why is the twitter command so restrictive?
+Mentioning isn't allowed to prevent someone bypassing being blocked, twitter allows you to block accounts from interacting with you so if you blocked someone because they were spamming you what's stopping that someone from using Tenshi to keep spamming you?
 
+Profane words are censored to stop twitters bots from auto suspending Tenshi because someone used too many profane words or whatever. https://help.twitter.com/en/safety-and-security/offensive-tweets-and-content Twitter says they allow stuff like that but better safe than sorry
 
+Non ascii text is removed to stop someone using a lookalike character to try and bypass the profanity filter eg ＴеnႽһᎥ instead of Tenshi
+
+Discord account requirements are to stop someone making a new account to evade being blacklisted
+
+tl;dr: I don't want Tenshi's account suspended
 
 ***
 
