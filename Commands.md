@@ -32,20 +32,14 @@ Commands can be ran by mentioning tenshi (@tenshibot)
 | honk                | Chen honk                                                    |
 | gif                 | Random Touhou GIF                                            |
 | hooray              | Walfas Cirno hooray                                          |
-| f                   | Pay respects                                                 |
+| f                   | Pay respects (mention only)                                  |
 | sendtweet `<tweet>` | Send a tweet                                                 |
 | confused            | `¯\_(ツ)_/¯`                                                 |
 | ai `<query>`        | Ask Cleverbot something                                      |
 
 *AI command may produce a response that may not be suitable for all servers depending on the query, use with caution
 
-*f command only works by mention to avoid clashes with other bots
-
 *It's recomended to read the Twitter wiki page when using the sendtweet feature for the first time
-
-*Twitter features are expermential and may be disabled at any time
-
-*Account needs to be 1+ month old to use twitter
 
 
 ## Touhou images
