@@ -36,6 +36,8 @@ Discord account requirements are to stop someone making a new account to evade b
 
 tl;dr: I don't want Tenshi's account suspended
 
+Twitter is a free website so if you desprately want to post something that Tenshi won't allow, make an account https://twitter.com/i/flow/signup
+
 ***
 
 ## Troubleshooting/Errors
