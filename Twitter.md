@@ -9,8 +9,11 @@ Twitter functionality allows users to send phrases and other things
 
 What you tweet is up to you but please be mindful of Twitter's rules https://help.twitter.com/en/rules-and-policies/twitter-rules
 
-## Account requirements
-Your Discord account needs to be at least a month old in order to use the Twitter feature
+## Account/Server requirements
+* Discord account needs to be more than a month old
+* Your server needs at least 4 members
+* Tenshi needs to be in the server for at least 2 days
+* Your account needs to be in the server for at least 2 days
 
 ## Links in tweets
 At this time no links are supported 
