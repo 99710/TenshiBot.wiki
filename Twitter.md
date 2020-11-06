@@ -1,4 +1,4 @@
-Note: This feature is experimental and may be disabled/changed at any time, Tenshi is NOT a replacement for a personal twitter account
+Note: This feature is experimental and may be disabled/changed at any time, Tenshi is not a replacement for a personal twitter account
 
 ## Using Twitter functionality
 ![twitter](https://github.com/99710/TenshiBot/blob/master/pics/wiki/twitter.PNG)
