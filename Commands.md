@@ -61,7 +61,6 @@ Get a random Touhou image from safebooru without having to type the full charact
 
 ## Touhou images (fan characters)
 
-
 | Command          | Description                                                  |
 |------------------|--------------------------------------------------------------|
 | Youka            | Youka Kazami (Daughter of Yuuka)                             |
