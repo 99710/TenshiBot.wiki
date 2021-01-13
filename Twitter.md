@@ -11,9 +11,9 @@ What you tweet is up to you but please be mindful of Twitter's rules https://hel
 
 ## Account/Server requirements
 * Discord account needs to be more than a month old
-* Your server needs at least 4 members
-* Tenshi needs to be in the server for at least 2 days
-* Your account needs to be in the server for at least 2 days
+* Your server needs at least 5 members
+* Tenshi needs to be in the server for at least 7 days
+* Your account needs to be in the server for at least 5 days
 
 ## Links in tweets
 At this time no links are supported 
