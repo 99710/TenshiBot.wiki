@@ -1,5 +1,6 @@
 # TenshiBot Commands
 Commands can be ran by mentioning tenshi (@tenshibot)
+Commands listed with <> can accept a value
 
 ## General commands 
 
@@ -32,10 +33,11 @@ Commands can be ran by mentioning tenshi (@tenshibot)
 | honk                | Chen honk                                                    |
 | gif                 | Random Touhou GIF                                            |
 | hooray              | Walfas Cirno hooray                                          |
-| f                   | Pay respects (mention only)                                  |
 | sendtweet `<tweet>` | Send a tweet                                                 |
 | confused            | `¯\_(ツ)_/¯`                                                 |
 | ai `<query>`        | Ask Cleverbot something                                      |
+| fumo                | Random fumo image                                            |
+| cirnoed `<someone>` | Cirno someone                                                |
 
 *AI command may produce a response that may not be suitable for all servers depending on the query, use with caution
 
