@@ -95,4 +95,8 @@
 * Shinki
 * Yumemi
 * Sariel
+* Mike
+* Sannyo
+* Takane
+
 
