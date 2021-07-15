@@ -43,6 +43,11 @@ Twitter is a free website so if you desprately want to post something that Tensh
 
 I may also change restrictions as i see fit
 
+## Help, I've been blacklisted from using the twitter command
+You can use =messagedev to ask to be removed from the twitter blacklist depending on what you did to get blacklisted in the first place
+
+(Do not use this command to harass the dev because you've been blacklisted, if you do then you'll also be blocked from using messagedev)
+
 ***
 
 ## Troubleshooting/Errors
@@ -52,20 +57,4 @@ I may also change restrictions as i see fit
 You are trying to tweet using non ASCII characters which aren't supported at this time
 
 [More information](http://www.asciitable.com/)
-
-
-### Username error
-![Error 2](https://github.com/99710/TenshiBot/blob/master/pics/wiki/tweet_error_2.PNG)
-
-Discord username contains profanity
-
-### URL error
-![Error 6](https://github.com/99710/TenshiBot/blob/master/pics/wiki/tweet_error_6.PNG)
-
-Tweet to be sent contains a URL or text that was detected as a URL 
-
-### Timeout error
-![Error 3](https://github.com/99710/TenshiBot/blob/master/pics/wiki/tweet_error_3.PNG)
-
-You didn't react to the confirmation prompt
 
