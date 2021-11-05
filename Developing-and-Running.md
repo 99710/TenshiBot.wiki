@@ -1,6 +1,6 @@
-This page details how to modifiy Tenshi's code and run your own instance of Tenshi
+This page details how to run your own instance of Tenshi and modifiy Tenshi's code
 
-Note: This is intended for users who want to modifiy Tenshi's code, if you just want to add Tenshi to your server then use the <a href="https://discordapp.com/oauth2/authorize?client_id=252442396879486976&scope=bot&permissions=67161152">invite link.</a>
+Note: If you just want to add Tenshi to your server then use the <a href="https://discordapp.com/oauth2/authorize?client_id=252442396879486976&scope=bot&permissions=67161152">invite link.</a>
 
 ## Requirements
 * Python 3.7+
@@ -16,6 +16,8 @@ Create the following files:
 * TenshiBot/Tokens/tenshi_debug.txt - Debug account token, Can be the same token as the main one
 
 **Optional (create but leave empty if not using)**
+* TenshiBot/Tokens/iku.txt - Token for iku.py
+* TenshiBot/Tokens/github.txt - Github token used for update checking features
 * TenshiBot/Tokens/twitter_access.txt - Twitter token
 * TenshiBot/Tokens/twitter_access_secret.txt - Twitter token
 * TenshiBot/Tokens/twitter_consumer.txt - Twitter token
@@ -30,7 +32,7 @@ Run these commands in a terminal from the TenshiBot folder
 
 `sudo chmod +x update_requirements_linux.sh`
 
-`./update_requirements_linux.sh`
+`./update_requirements_linux.sh` (or run `python3.7 -m pip install -r requirements.txt` if you don't like running random sh files)
 
 `cd ..`
 
