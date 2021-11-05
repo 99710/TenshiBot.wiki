@@ -25,6 +25,8 @@ Create the following files:
 * TenshiBot/Tokens/cleverbot.txt - Cleverbot Token
 * TenshiBot/Tokens/dbl_api.txt - Discord bot list/Top.gg API token
 
+Change `ownerid` in `Tenshi.py` to your discord account ID, Tenshi uses this to DM you on startup/events and allows you to run owner commands
+
 ## [Linux] Running Tenshi for the first time
 Run these commands in a terminal from the TenshiBot folder
 
