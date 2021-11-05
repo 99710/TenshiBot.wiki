@@ -38,3 +38,13 @@ Run these commands in a terminal from the TenshiBot folder
 
 `python3.7 Tenshi.py`
 
+## [Windows] Running Tenshi for the first time
+
+Run `update_requirements_win.bat` in the update folder
+
+Run `Tenshi.py`
+
+(Tenshi is configured to run in debug mode by default on a windows system, you can disable this by changing `win_dir_check` in `Tenshi.py`)
+
+
+
