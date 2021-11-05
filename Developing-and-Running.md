@@ -48,5 +48,18 @@ Run `Tenshi.py`
 
 (Tenshi is configured to run in debug mode by default on a windows system, you can disable this by changing `win_dir_check` in `Tenshi.py`)
 
+## Adding commands
+
+Tenshi uses standard discord.py rewrite syntax for commands
+
+
+    @bot.command()
+    async def ping(ctx):
+        await ctx.send('pong')
+
+
+![ping](https://github.com/KawashiroDev/TenshiBot/raw/master/pics/wiki/ping.PNG)
+
+
 
 
