@@ -1,3 +1,5 @@
+(Not final)
+
 This page details how Tenshi uses your data and how it's stored
 
 ## What data is collected?
@@ -22,8 +24,6 @@ Steps have been taken to prevent unauthorised access including:
 * Using a strong user password to prevent brute force login attacks
 * Using VeraCrypt to protect stored data against potential OVH data breaches
 
-In the event that the OVH server is non functional
-
 ## When is this data deleted?
 
 Data stored on the server is deleted by a crontab job every reboot or every 7 days, You can check Tenshi's uptime by using the `about` command
@@ -39,4 +39,12 @@ If you wish to not have your User or Server name/ID collected then don't use the
 ![messagdev](https://github.com/KawashiroDev/TenshiBot/raw/master/pics/wiki/dm_message.PNG)
 
 ![sendtweet](https://github.com/KawashiroDev/TenshiBot/raw/master/pics/wiki/dm_tweet.PNG)
+
+## Third party privacy policies 
+
+Twitter - sendtweet 
+
+Gelbooru - safebooru, gelbooru and image commands
+
+Travita - ai 
 
