@@ -34,7 +34,7 @@ Run these commands in a terminal from the TenshiBot folder
 
 `sudo chmod +x update_requirements_linux.sh`
 
-`./update_requirements_linux.sh` (or run `python3.7 -m pip install -r requirements.txt` if you don't like running random sh files)
+`./update_requirements_linux.sh` (or run `python3 -m pip install -r requirements.txt` if you don't like running random sh files)
 
 `cd ..`
 
