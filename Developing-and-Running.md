@@ -3,7 +3,7 @@ This page details how to run your own instance of Tenshi and modifiy Tenshi's co
 Note: If you just want to add Tenshi to your server then use the <a href="https://discordapp.com/oauth2/authorize?client_id=252442396879486976&scope=bot&permissions=67161152">invite link.</a>
 
 ## Requirements
-* Python 3.7+
+* Python 3.8+
 * Windows/Linux (Probably also works on MacOS, not tested)
 * 256MB RAM (Less than 1k servers on non GUI Debian, Ram scales with server count)
 * 500MB disk space
