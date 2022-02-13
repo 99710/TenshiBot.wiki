@@ -34,3 +34,4 @@ Danbooru has a 2 tag search limitation (for free users). Safebooru/Gelbooru does
 ## Limitations 
 * Gelbooru command cannot be used outside of NSFW channels
 * Loli and Shota tags cannot be searched for with the Gelbooru command, attempting to search for them will cause Tenshi to return no posts. This is intentional as the Discord TOS doesn't allow these types of images
+* Safebooru command has some basic tag filtration applied to it to try and not show images that some people don't consider safe
