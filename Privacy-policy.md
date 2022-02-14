@@ -18,7 +18,8 @@ The data is stored on a VPS hosted by OVH running Debian Linux.
 
 ## When is this data deleted?
 
-Data stored on the server is deleted by a crontab job every server reboot
+Command logs are deleted by a crontab job every server reboot
+
 ## How do i opt out?
 
 If you wish to not have your User or Server name/ID collected then don't use the `messagedev` or `sendtweet` commands
