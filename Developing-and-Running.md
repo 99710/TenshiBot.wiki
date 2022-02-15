@@ -78,8 +78,8 @@ Run `Tenshi.py`
 | tenkomode              | reshuffles tenshi's avatar and resets tenshi's status               |
 | bantest                | bans and then unbans you from the current server                    |
 | kickme                 | kicks you from the current server                                   |
-| yeetserver             | makes tenshi leave a spefific server                                |
-| delmsg                 | makes tenshi delete a spefific message, needs manage message perms  |
+| yeetserver             | makes tenshi leave a specific server                                |
+| delmsg                 | makes tenshi delete a specific message, needs manage message perms  |
 | console                | runs a command on the host system, can cause tenshi to freeze       |
 | tenko_ai               | old cleverbot command                                               |
 | tenko_ai2              | old cleverbot command                                               |
@@ -98,7 +98,7 @@ Run `Tenshi.py`
 | genquery               | sends the query that tenshi uses for character images               |
 | genquery2              | prints to console the query that tenshi uses for character images   |
 | messageuser            | sends a message to a user, users can reply using messagedev         |
-| rsay                   | sends a message to a spefific channel                               |
+| rsay                   | sends a message to a specific channel                               |
 
 
 ## Adding commands
