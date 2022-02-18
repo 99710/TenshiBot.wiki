@@ -48,23 +48,14 @@ Run `Tenshi.py`
 
 (Tenshi is configured to run in debug mode by default on a windows system, you can disable this by changing `win_dir_check` in `Tenshi.py`)
 
-## Owner/debug commands (as of 2.5.8)
+## Management commands (as of 2.5.8)
+
+All of these commands require you to be the owner to run.
 
 | Command                | Description                                                         |
 |------------------------|---------------------------------------------------------------------|
 | update                 | command to update Tenshi from this github, doesn't work             |
-| ldtest                 | language detection module test                                      |
-| dmtest                 | sends you a DM                                                      |
-| playsound              | plays maxi3dx+ entry theme using playsound                          |
-| dumpserverid           | sends the id of the current server                                  |
-| nestedreacttest        | command to test nested reacts for multi level  interaction          |
-| typingtest             | command to test tenshi showing she's typing, doesn't work           |
-| nsfwtest               | command to check if a channel is set as nsfw or not                 |
-| permstest              | tests if tenshi has certian permissions, currently set to admin     |
-| ping2                  | responds with "pong", it's named ping2 to not clash with other bots |
-| errortest              | intentionally broken command, should dm you with an errror          |
 | restart                | executes "reboot.sh", silently fails if a non owner runs this       |
-| accdatetest2           | used to test account date comparison code used in twitter command   |
 | vpsreboot              | executes "sudo reboot", reboots whole server                        |
 | vpsreboot_u            | updates all pip modules then reboots server, hasn't been updated    |
 | update_pycord          | executes "pycord_update.sh" in the update folder                    |
@@ -76,15 +67,35 @@ Run `Tenshi.py`
 | shuffleavatar          | chooses a new avatar from /avatars/normal/                          |
 | cirnomode              | sets tenshi's avatar to a cirno image, used on cirno day            |
 | tenkomode              | reshuffles tenshi's avatar and resets tenshi's status               |
-| bantest                | bans and then unbans you from the current server                    |
-| kickme                 | kicks you from the current server                                   |
 | yeetserver             | makes tenshi leave a specific server                                |
 | delmsg                 | makes tenshi delete a specific message, needs manage message perms  |
 | console                | runs a command on the host system, can cause tenshi to freeze       |
+| posttweet              | admin twitter command                                               |
+| messageuser            | sends a message to a user, users can reply using messagedev         |
+
+
+## Debug commands (as of 2.5.8)
+
+Commands listed here were added for testing a specific feature during development and don't serve any function to an end user.
+
+| Command                | Description                                                         |
+|------------------------|---------------------------------------------------------------------|
+| ldtest                 | language detection module test                                      |
+| dmtest                 | sends you a DM                                                      |
+| playsound              | plays maxi3dx+ entry theme using playsound                          |
+| dumpserverid           | sends the id of the current server                                  |
+| nestedreacttest        | command to test nested reacts for multi level  interaction          |
+| typingtest             | command to test tenshi showing she's typing, doesn't work           |
+| nsfwtest               | command to check if a channel is set as nsfw or not                 |
+| permstest              | tests if tenshi has certian permissions, currently set to admin     |
+| ping2                  | responds with "pong", it's named ping2 to not clash with other bots |
+| errortest              | intentionally broken command, should dm you with an errror          |
+| accdatetest2           | used to test account date comparison code used in twitter command   |
+| bantest                | bans and then unbans you from the current server                    |
+| kickme                 | kicks you from the current server                                   |
 | tenko_ai               | old cleverbot command                                               |
 | tenko_ai2              | old cleverbot command                                               |
 | sendtweet2             | twitter command using a different cooldown system, doesn't work     |
-| posttweet              | admin twitter command                                               |
 | dumptwitterinfo        | sends twitter account info                                          |
 | censortest             | tests profanity filter module used in the twitter command           |
 | censortestascii        | tests profanity filter module + non ascii strip function            |
@@ -97,7 +108,6 @@ Run `Tenshi.py`
 | testimage4             | broken                                                              |
 | genquery               | sends the query that tenshi uses for character images               |
 | genquery2              | prints to console the query that tenshi uses for character images   |
-| messageuser            | sends a message to a user, users can reply using messagedev         |
 | rsay                   | sends a message to a specific channel                               |
 
 
