@@ -5,8 +5,8 @@ Note: If you just want to add Tenshi to your server then use the <a href="https:
 ## Requirements
 * Python 3.8+
 * Windows/Linux (Probably also works on MacOS, not tested)
-* 256MB RAM (Less than 1k servers on non GUI Debian, Ram scales with server count)
-* 500MB disk space
+* 256MB RAM (non GUI Debian) / 1.5GB RAM (stock ubuntu with GUI) (RAM scales with server count)
+* 500MB free disk space
 
 ## Before running
 Create the following files:
@@ -38,7 +38,7 @@ Run these commands in a terminal from the TenshiBot folder
 
 `cd ..`
 
-`python3.7 Tenshi.py`
+`python3.8 Tenshi.py`
 
 ## [Windows] Running Tenshi for the first time
 
