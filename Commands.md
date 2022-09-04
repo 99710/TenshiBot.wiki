@@ -2,6 +2,7 @@
 Commands can be ran by mentioning tenshi (@tenshibot)
 Commands listed with <> can accept a value
 
+Tenshi also supports slash commands
 ## General commands 
 
 | Command                | Description                                                |
