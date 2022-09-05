@@ -2,7 +2,7 @@
 Commands can be ran by mentioning tenshi (@tenshibot)
 Commands listed with <> can accept a value
 
-Tenshi also supports slash commands
+Tenshi also supports some slash commands
 ## General commands 
 
 | Command                | Description                                                |
@@ -36,13 +36,15 @@ Tenshi also supports slash commands
 | hooray              | Walfas Cirno hooray                                          |
 | sendtweet `<tweet>` | Send a tweet                                                 |
 | confused            | `¯\_(ツ)_/¯`                                                 |
-| ai `<query>`        | Ask Cleverbot something                                      |
 | fumo                | Random fumo image                                            |
 | cirnoed `<someone>` | Cirno someone                                                |
 
-*AI command may produce a response that may not be suitable for all servers depending on the query, use with caution
-
 *It's recomended to read the Twitter wiki page when using the sendtweet feature for the first time
+
+## Slash commands
+Start typing / or click the + button to bring up the slash commands menu
+
+![twitter](https://github.com/99710/TenshiBot/blob/master/pics/wiki/slash_cmd.png)
 
 
 ## Touhou images
@@ -71,21 +73,6 @@ Get a random Touhou image from safebooru without having to type the full charact
 | ex_rumia         | Rumia in 'EX' form                                           |
 | Hei              | Hei Meiling/Lie Meiling                                      |
 | flan-maman       | Older Flandre                                                |
-
-
-## Other images
-
-| Command          | Description                                                  |
-|------------------|--------------------------------------------------------------|
-| Suguri           | Suguri from S/AOS/OJ                                         |
-
-
-## debugging commands
-Commands in this section are/were used for testing things and may get removed/break at any time
-
-| Command          | Description                                                  |
-|------------------|--------------------------------------------------------------|
-| nsfwtest         | checks to see if a channel is set as nsfw , won't work in DMs|
 
 
 
