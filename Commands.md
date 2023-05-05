@@ -22,7 +22,6 @@ Tenshi also supports some slash commands
 | Command             | Description                                                  |
 |---------------------|--------------------------------------------------------------|
 | safebooru`<tag>`    | Search safebooru                                             |
-| gelbooru`<tag>`     | Search gelbooru, can only be used in nsfw channels           |
 | rate`<item>`        | Rate something                                               |
 | say`<something>`    | Make Tenshi say stuff                                        |
 | dsay`<something>`   | same as say but deletes the invoking command                 |
