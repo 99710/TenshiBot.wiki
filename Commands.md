@@ -43,7 +43,7 @@ Tenshi also supports some slash commands
 ## Slash commands
 Start typing / or click the + button to bring up the slash commands menu
 
-![Slash commands](https://github.com/99710/TenshiBot/blob/master/pics/wiki/slash_cmd.png)
+![Slash commands](https://github.com/99710/TenshiBot/blob/master/pics/wiki/slash_cmd2.png)
 
 
 ## Touhou images
