@@ -1,7 +1,7 @@
-## What is Safebooru/Gelbooru
+## What is Safebooru
 Safebooru and Gelbooru are tag based image search website, read more about booru sites [here](https://tvtropes.org/pmwiki/pmwiki.php/Main/ImageBooru)
 
-## Why Safebooru/Gelbooru instead of Danbooru?
+## Why Safebooru instead of Danbooru?
 Danbooru has a 2 tag search limitation (for free users). Safebooru/Gelbooru doesn't have this
 
 ## Searching Safebooru/Gelbooru
