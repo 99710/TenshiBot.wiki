@@ -25,14 +25,5 @@ Danbooru has a 2 tag search limitation (for free users). Safebooru/Gelbooru does
 * This is purely clientside, if you want to make changes to your query then copy it from the embed
 ![italic](https://github.com/99710/TenshiBot/blob/master/pics/wiki/italic.PNG)
 
-## I'm trying to use the gelbooru in a nsfw channel but Tenshi keeps saying the channel isn't NSFW
-* [The channel isn't marked as an NSFW channel in the channel settings](https://support.discordapp.com/hc/en-us/articles/115000084051-NSFW-channels-and-content)
-
-## Gelbooru isn't giving me any NSFW images
-* Add rating:explicit as a search tag
-
 ## Limitations 
-* Gelbooru command cannot be used outside of NSFW channels
-* The Gelbooru slash command has some restrictions to try and comply with Discord's app directory TOS
-* Loli and Shota tags cannot be searched for with the Gelbooru command, attempting to search for them will cause Tenshi to return no posts. This is intentional as the Discord TOS doesn't allow these types of images
 * Safebooru command has some basic tag filtration applied to it to try and not show images that some people don't consider safe
