@@ -4,7 +4,7 @@ Safebooru and Gelbooru are tag based image search website, read more about booru
 ## Why Safebooru instead of Danbooru?
 Danbooru has a 2 tag search limitation (for free users). Safebooru/Gelbooru doesn't have this
 
-## Searching Safebooru/Gelbooru
+## Searching Safebooru
 * When searching for a character you'll need to know their tag eg. `hinanawi_tenshi`
 * if you want to search for multiple characters then put a + inbetween the character tags eg `hinanawi_tenshi+nagae_iku`
 * if you want to ignore a tag then put `-<tag>` in the search query, eg `hinanawi_tenshi+-nagae_iku` will search for images of Tenshi but will ignore any images of Tenshi with Iku
