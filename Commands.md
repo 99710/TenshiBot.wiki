@@ -33,10 +33,12 @@ Tenshi also supports some slash commands
 | honk                | Chen honk                                                    |
 | gif                 | Random Touhou GIF                                            |
 | hooray              | Walfas Cirno hooray                                          |
-| sendtweet `<tweet>` | Send a tweet                                                 |
+| sendtweet `<tweet>` | Send a tweet (currently broken)                              |
 | confused            | `¯\_(ツ)_/¯`                                                 |
 | fumo                | Random fumo image                                            |
 | cirnoed `<someone>` | Cirno someone                                                |
+| sanae `<someone>`   | Sanae someone (running this without mentioning someone will run the normal sanae image command)|
+| touhover            | It's touhover :marisad:                                      |
 
 *It's recomended to read the Twitter wiki page when using the sendtweet feature for the first time
 
