@@ -125,5 +125,11 @@ Tenshi uses standard discord.py rewrite syntax for commands
 ![ping](https://github.com/KawashiroDev/TenshiBot/raw/master/pics/wiki/ping.PNG)
 
 
+## Development recommendations
+
+* Commands that allow users to specifiy things for Tenshi to say should not allow mentioning everyone or roles
+
+
+
 
 
