@@ -2,8 +2,9 @@
 Due to Elon Musk's Twitter API and account inactivity changes, Twitter functionality has been removed. This wiki page will remain here for legacy purposes
 
 ***
+Twitter is also known as "X" 
 
-Note: This feature is experimental and may be disabled/changed at any time, Tenshi is not a replacement for a personal twitter account
+This feature is experimental and may be disabled/changed at any time, Tenshi is not a replacement for a personal twitter account
 
 ## Using Twitter functionality
 ![twitter](https://github.com/99710/TenshiBot/blob/master/pics/wiki/twitter.PNG)
