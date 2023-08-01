@@ -127,7 +127,7 @@ Tenshi uses standard discord.py rewrite syntax for commands
 
 ## Development recommendations
 
-* Commands that allow users to specifiy things for Tenshi to say should not allow mentioning everyone or roles
+* Commands that allow users to specifiy things for Tenshi to say should not allow mentioning everyone or roles in case a server has given Tenshi admin permissions
 
 
 
