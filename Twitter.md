@@ -1,5 +1,5 @@
 ## Update
-Due to Elon Musk's Twitter API and account inactivity changes, Twitter functionality has been removed. This wiki page will remain here for legacy purposes
+Due to Elon Musk's Twitter API and account inactivity changes, Twitter functionality is currently broken and is unlikely to be fixed. This wiki page will remain here for legacy purposes
 
 ***
 Twitter is also known as "X" 
